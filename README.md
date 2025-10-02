@@ -1,4 +1,4 @@
-# Text Classification with Pytorch
+# Text Classification with Pytorch 
 
 ## Objective
 Explore different text representations on the **20NewsGroup dataset**, from classical methods to neural approaches with Pytorch.
